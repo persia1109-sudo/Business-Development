@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Red Arrow Business Growth | International Business Development</title>
+
+<meta name="description" content="Red Arrow Business Growth connects international business opportunities, investment partnerships, market expansion and commercial representation across Saudi Arabia and the GCC.">
+
+<meta name="theme-color" content="#080d19">
+
+<style>
+:root {
+    --bg: #080d19;
+    --bg2: #101a2c;
+    --red: #e63946;
+    --silver: #dce3ed;
+    --white: #ffffff;
+    --muted: #a5b0c1;
+    --border: rgba(255,255,255,0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* BACKGROUND */
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+        radial-gradient(ellipse at 75% 20%, #192d4b 0%, transparent 45%),
+        radial-gradient(ellipse at 10% 80%, #241322 0%, transparent 40%),
+        #080d19;
+}
+
+#particles {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(8,13,25,0.92);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 17px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.logo small {
+    display: block;
+    color: var(--silver);
+    font-size: 9px;
+    letter-spacing: 4px;
+    margin-top: 4px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: #d7dfeb;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--red);
+}
+
+.nav-contact {
+    background: var(--red);
+    padding: 12px 19px;
+    border-radius: 5px;
+    color: white !important;
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 9px 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    max-width: 1250px;
+    min-height: 690px;
+    margin: auto;
+    padding: 75px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #ff6570;
+    border: 1px solid rgba(230,57,70,.4);
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5.5vw, 72px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero p {
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 540px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 24px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn-red {
+    background: var(--red);
+    color: white;
+}
+
+.btn-red:hover {
+    background: #bd2635;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255,255,255,.35);
+}
+
+.btn-outline:hover {
+    border-color: var(--red);
+    color: #ff6570;
+}
+
+/* 3D GLOBE */
+
+.globe-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 430px;
+    perspective: 1000px;
+    overflow: hidden;
+}
+
+.globe {
+    width: min(340px, 75vw);
+    height: min(340px, 75vw);
+    position: relative;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 35% 30%, rgba(110,170,220,.55), transparent 20%),
+        radial-gradient(circle at 40% 40%, #254e79 0%, #102641 38%, #07111f 70%);
+    box-shadow:
+        inset -30px -25px 60px #020711,
+        inset 15px 10px 45px rgba(100,160,220,.3),
+        0 0 70px rgba(42,112,180,.25);
+    animation: globeFloat 6s ease-in-out infinite;
+    transform-style: preserve-3d;
+}
+
+.globe::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 36px,
+            rgba(130,190,235,.18) 37px,
+            transparent 38px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 36px,
+            rgba(130,190,235,.18) 37px,
+            transparent 38px
+        );
+    opacity: .8;
+    animation: rotateGrid 18s linear infinite;
+}
+
+.globe::after {
+    content: "";
+    position: absolute;
+    inset: -18px;
+    border: 1px solid rgba(230,57,70,.55);
+    border-radius: 50%;
+    transform: rotateX(65deg);
+    box-shadow: 0 0 20px rgba(230,57,70,.2);
+}
+
+.globe-shine {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: linear-gradient(130deg,
+        rgba(255,255,255,.18),
+        transparent 40%,
+        rgba(0,0,0,.5));
+}
+
+.orbit {
+    position: absolute;
+    inset: -45px;
+    border: 1px solid rgba(255,255,255,.17);
+    border-radius: 50%;
+    transform: rotateX(68deg) rotateZ(-25deg);
+    animation: orbit 15s linear infinite;
+}
+
+.orbit.two {
+    inset: -65px;
+    transform: rotateX(70deg) rotateZ(35deg);
+    border-color: rgba(230,57,70,.35);
+    animation-direction: reverse;
+}
+
+.orbit-dot {
+    position: absolute;
+    top: 50%;
+    left: -5px;
+    width: 10px;
+    height: 10px;
+    background: var(--red);
+    border-radius: 50%;
+    box-shadow: 0 0 15px var(--red);
+}
+
+.globe-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-shadow: 0 3px 15px black;
+}
+
+@keyframes globeFloat {
+    0%,100% { transform: translateY(0) rotateY(-10deg); }
+    50% { transform: translateY(-15px) rotateY(10deg); }
+}
+
+@keyframes rotateGrid {
+    from { transform: rotateY(0deg); }
+    to { transform: rotateY(360deg); }
+}
+
+@keyframes orbit {
+    from { transform: rotateX(68deg) rotateZ(0deg); }
+    to { transform: rotateX(68deg) rotateZ(360deg); }
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 95px 25px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading small {
+    color: var(--red);
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px,4vw,44px);
+    margin-top: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-content h2 {
+    font-size: 37px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.about-content h2 span {
+    color: var(--red);
+}
+
+.about-content p {
+    color: var(--muted);
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.about-box {
+    padding: 40px;
+    border: 1px solid var(--border);
+    background: linear-gradient(145deg, #17243a, #0c1423);
+    border-radius: 12px;
+    transform: perspective(900px) rotateY(-5deg);
+    transition: .4s;
+}
+
+.about-box:hover {
+    transform: perspective(900px) rotateY(0deg) translateY(-5px);
+}
+
+.about-box h3 {
+    color: var(--red);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+/* SERVICES */
+
+.services {
+    background: rgba(255,255,255,.018);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: linear-gradient(145deg,#17243a,#0c1423);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 32px 26px;
+    transition: .4s;
+    transform-style: preserve-3d;
+}
+
+.service-card:hover {
+    transform: translateY(-10px) perspective(800px) rotateX(3deg);
+    border-color: var(--red);
+    box-shadow: 0 20px 40px rgba(0,0,0,.3);
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+/* GLOBAL MARKETS */
+
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+
+.market {
+    text-align: center;
+    padding: 28px 15px;
+    background: #121e31;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.market:hover {
+    border-color: var(--red);
+    transform: translateY(-5px);
+}
+
+.market strong {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.market span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* OPPORTUNITY */
+
+.opportunity {
+    background:
+        linear-gradient(120deg,rgba(13,25,44,.96),rgba(8,13,25,.96));
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.opportunity-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.opportunity h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.opportunity h2 span {
+    color: var(--red);
+}
+
+.opportunity p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.opportunity-list {
+    display: grid;
+    gap: 15px;
+}
+
+.opportunity-item {
+    padding: 20px;
+    border-left: 3px solid var(--red);
+    background: rgba(255,255,255,.045);
+    color: var(--silver);
+    font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.contact-item {
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--silver);
+    font-size: 14px;
+}
+
+.contact-item span {
+    color: var(--red);
+    margin-right: 10px;
+}
+
+.contact-form {
+    padding: 30px;
+    background: #121e31;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.contact-form h3 {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    background: #080d19;
+    border: 1px solid var(--border);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    color: white;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050913;
+    border-top: 1px solid var(--border);
+    padding: 45px 25px;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-inner p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 23px;
+    right: 23px;
+    width: 58px;
+    height: 58px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: white;
+    z-index: 1000;
+    box-shadow: 0 5px 25px rgba(37,211,102,.3);
+    transition: .3s;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1);
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #0b1322;
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 65px;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .globe-area {
+        min-height: 390px;
+    }
+
+    .about-grid,
+    .opportunity-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .market-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:550px) {
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-box {
+        padding: 25px;
+    }
+
+    section {
+        padding: 70px 18px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+<canvas id="particles"></canvas>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="navbar">
+
+<a href="#home" class="logo">
+RED <span>ARROW</span>
+<small>BUSINESS GROWTH</small>
+</a>
+
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+☰
+</button>
+
+<div class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Services</a>
+<a href="#markets">Markets</a>
+<a href="#opportunities">Opportunities</a>
+<a href="#contact" class="nav-contact">Contact Us</a>
+</div>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<main>
+
+<section class="hero" id="home">
+
+<div class="hero-content reveal">
+
+<div class="hero-label">
+INTERNATIONAL BUSINESS DEVELOPMENT NETWORK
+</div>
+
+<h1>
+Connecting<br>
+<span>Opportunities.</span><br>
+Building Businesses.
+</h1>
+
+<p>
+Red Arrow Business Growth helps companies explore new markets,
+establish strategic partnerships and unlock international
+business opportunities across Saudi Arabia and the GCC region.
+</p>
+
+<div class="hero-buttons">
+<a href="#services" class="btn btn-red">EXPLORE OUR SERVICES</a>
+<a href="#contact" class="btn btn-outline">LET'S CONNECT</a>
+</div>
+
+</div>
+
+<div class="globe-area reveal">
+
+<div class="globe">
+
+<div class="globe-shine"></div>
+
+<div class="globe-center">
+RED ARROW
+</div>
+
+<div class="orbit">
+<div class="orbit-dot"></div>
+</div>
+
+<div class="orbit two">
+<div class="orbit-dot"></div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container about-grid">
+
+<div class="about-content reveal">
+
+<div class="hero-label">WHO WE ARE</div>
+
+<h2>
+Building Connections.<br>
+Creating <span>Global Growth.</span>
+</h2>
+
+<p>
+Red Arrow Business Growth is an international business
+development company focused on connecting businesses,
+investors and strategic partners with opportunities
+across Saudi Arabia and the GCC region.
+</p>
+
+<p>
+We support companies seeking market expansion, strategic
+alliances, commercial representation and business
+development opportunities.
+</p>
+
+<p>
+Our approach is built on relationships, market understanding,
+commercial strategy and long-term partnerships.
+</p>
+
+<a href="#contact" class="btn btn-red">CONNECT WITH US</a>
+
+</div>
+
+<div class="about-box reveal">
+
+<h3>Our Vision</h3>
+
+<p>
+To become a trusted international business development
+network connecting markets, businesses, investors and
+strategic partners.
+</p>
+
+<br>
+
+<h3>Our Mission</h3>
+
+<p>
+To create meaningful business connections, facilitate
+commercial opportunities and support sustainable
+international business growth.
+</p>
+
+<br>
+
+<h3>Our Approach</h3>
+
+<p>
+Strategic thinking, professional relationships,
+market intelligence and opportunity-driven execution.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+<div class="section-heading reveal">
+
+<small>WHAT WE DO</small>
+
+<h2>Our Business Services</h2>
+
+<p>
+Strategic business development solutions designed
+to connect companies with new opportunities.
+</p>
+
+</div>
+
+<div class="service-grid">
+
+<div class="service-card reveal">
+<div class="service-icon">🌍</div>
+<h3>Market Expansion</h3>
+<p>
+Supporting companies exploring new markets,
+identifying commercial opportunities and
+developing international growth strategies.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">🤝</div>
+<h3>Partnerships & Joint Ventures</h3>
+<p>
+Connecting businesses with potential strategic
+partners and supporting the development
+of long-term commercial relationships.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">💼</div>
+<h3>Investment & Business Opportunities</h3>
+<p>
+Facilitating connections between businesses,
+investors and potential commercial opportunities.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">🏢</div>
+<h3>Business Setup & Market Entry</h3>
+<p>
+Business entry guidance, market positioning
+and coordination with relevant professional
+service providers.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">📈</div>
+<h3>Sales Development</h3>
+<p>
+Developing commercial relationships,
+identifying potential customers and
+supporting business growth initiatives.
+</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">🌐</div>
+<h3>Commercial Representation</h3>
+<p>
+Supporting companies seeking commercial
+representation and business development
+relationships in target markets.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MARKETS -->
+
+<section id="markets">
+
+<div class="container">
+
+<div class="section-heading reveal">
+
+<small>OUR INTERNATIONAL NETWORK</small>
+
+<h2>Connecting Global Markets</h2>
+
+<p>
+Exploring business opportunities across key
+regional and international markets.
+</p>
+
+</div>
+
+<div class="market-grid">
+
+<div class="market reveal">
+<strong>🇸🇦 Saudi Arabia</strong>
+<span>Kingdom of Saudi Arabia</span>
+</div>
+
+<div class="market reveal">
+<strong>🇧🇭 Bahrain</strong>
+<span>Kingdom of Bahrain</span>
+</div>
+
+<div class="market reveal">
+<strong>🇦🇪 United Arab Emirates</strong>
+<span>UAE</span>
+</div>
+
+<div class="market reveal">
+<strong>🇴🇲 Oman</strong>
+<span>Sultanate of Oman</span>
+</div>
+
+<div class="market reveal">
+<strong>🇶🇦 Qatar</strong>
+<span>State of Qatar</span>
+</div>
+
+<div class="market reveal">
+<strong>🇰🇼 Kuwait</strong>
+<span>State of Kuwait</span>
+</div>
+
+<div class="market reveal">
+<strong>🇺🇸 United States</strong>
+<span>USA</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- OPPORTUNITIES -->
+
+<section class="opportunity" id="opportunities">
+
+<div class="container opportunity-grid">
+
+<div class="reveal">
+
+<div class="hero-label">GROW BEYOND BORDERS</div>
+
+<h2>
+Your Next Business Opportunity
+Starts With <span>A Connection.</span>
+</h2>
+
+<p>
+Whether you are entering Saudi Arabia, expanding
+across the GCC or looking for international
+business partners, Red Arrow Business Growth
+can help you explore the right connections.
+</p>
+
+<br>
+
+<a href="#contact" class="btn btn-red">
+DISCUSS YOUR BUSINESS GOALS
+</a>
+
+</div>
+
+<div class="opportunity-list reveal">
+
+<div class="opportunity-item">
+01 — International Market Development
+</div>
+
+<div class="opportunity-item">
+02 — Strategic Business Partnerships
+</div>
+
+<div class="opportunity-item">
+03 — Investment Opportunity Connections
+</div>
+
+<div class="opportunity-item">
+04 — Business Entry & Expansion
+</div>
+
+<div class="opportunity-item">
+05 — Commercial Growth & Representation
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="section-heading reveal">
+
+<small>LET'S BUILD SOMETHING TOGETHER</small>
+
+<h2>Connect With Red Arrow</h2>
+
+<p>
+Tell us about your business goals.
+Let's explore opportunities together.
+</p>
+
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info reveal">
+
+<h3>Start a Conversation</h3>
+
+<p>
+We welcome inquiries from companies,
+investors, entrepreneurs and potential
+strategic partners interested in
+international business development.
+</p>
+
+<div class="contact-item">
+<span>✉</span>
+admin@redarrow.it.com
+</div>
+
+<div class="contact-item">
+<span>☎</span>
++966 54 610 6380
+</div>
+
+<div class="contact-item">
+<span>📍</span>
+Head Office: Riyadh, Saudi Arabia
+</div>
+
+<div class="contact-item">
+<span>🌐</span>
+Saudi Arabia & GCC Region
+</div>
+
+<br>
+
+<a href="https://wa.me/966546106380"
+class="btn btn-red" target="_blank" rel="noopener">
+CHAT ON WHATSAPP
+</a>
+
+</div>
+
+<div class="contact-form reveal">
+
+<h3>Business Inquiry</h3>
+
+<form id="contactForm">
+
+<input type="text" id="name"
+placeholder="Your Full Name" required>
+
+<input type="text" id="company"
+placeholder="Company Name">
+
+<input type="email" id="email"
+placeholder="Your Email Address" required>
+
+<input type="text" id="country"
+placeholder="Your Country">
+
+<textarea id="message"
+placeholder="Tell us about your business requirements..."
+required></textarea>
+
+<button type="submit" class="btn btn-red">
+SEND BUSINESS INQUIRY
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-inner">
+
+<div>
+<div class="logo">
+RED <span>ARROW</span>
+<small>BUSINESS GROWTH</small>
+</div>
+
+<p>
+Connecting Opportunities. Building Businesses.<br>
+Expanding Markets.
+</p>
+</div>
+
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#markets">Markets</a>
+<a href="#contact">Contact</a>
+</div>
+
+<p>
+© <span id="year"></span> Red Arrow Business Growth.<br>
+All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a href="https://wa.me/966546106380"
+class="whatsapp"
+target="_blank"
+rel="noopener"
+aria-label="Contact Red Arrow on WhatsApp">
+☎
+</a>
+
+<script>
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuBtn.setAttribute("aria-expanded", isOpen);
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+/* COPYRIGHT YEAR */
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+/* SCROLL ANIMATION */
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {threshold: 0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+/* CONTACT FORM - WHATSAPP */
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const company = document.getElementById("company").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const country = document.getElementById("country").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (!name || !email || !message) {
+        alert("Please complete all required fields.");
+        return;
+    }
+
+    const text =
+`NEW BUSINESS INQUIRY - RED ARROW BUSINESS GROWTH
+
+Name: ${name}
+Company: ${company}
+Email: ${email}
+Country: ${country}
+
+Message:
+${message}`;
+
+    const whatsappURL =
+    "https://wa.me/966546106380?text=" + encodeURIComponent(text);
+
+    window.open(whatsappURL, "_blank", "noopener");
+
+});
+
+/* ANIMATED PARTICLES */
+
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+
+function resizeCanvas() {
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    canvas.width = window.innerWidth * dpr;
+    canvas.height = window.innerHeight * dpr;
+
+    canvas.style.width = window.innerWidth + "px";
+    canvas.style.height = window.innerHeight + "px";
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    particles = [];
+
+    const count = Math.min(
+        Math.floor(window.innerWidth / 12),
+        100
+    );
+
+    for (let i = 0; i < count; i++) {
+
+        particles.push({
+
+            x: Math.random() * window.innerWidth,
+            y: Math.random() * window.innerHeight,
+            radius: Math.random() * 1.7 + 0.4,
+            speed: Math.random() * 0.35 + 0.1
+
+        });
+
+    }
+
+}
+
+function animateParticles() {
+
+    ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+    particles.forEach(p => {
+
+        p.y -= p.speed;
+
+        if (p.y < 0) {
+            p.y = window.innerHeight;
+            p.x = Math.random() * window.innerWidth;
+        }
+
+        ctx.beginPath();
+
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+
+        ctx.fillStyle = "rgba(180,205,235,0.45)";
+
+        ctx.fill();
+
+    });
+
+    requestAnimationFrame(animateParticles);
+
+}
+
+resizeCanvas();
+
+animateParticles();
+
+window.addEventListener("resize", resizeCanvas);
+
+</script>
+
+</body>
+</html>
