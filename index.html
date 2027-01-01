@@ -3,770 +3,996 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080c16">
 
-<title>Red Arrow Business Growth | International Business Development</title>
+<title>Red Arrow Business Growth | Connecting Global Opportunities</title>
 
-<meta name="description" content="Red Arrow Business Growth connects international business opportunities, investment partnerships, market expansion and commercial representation across Saudi Arabia and the GCC.">
+<meta name="description" content="Red Arrow Business Growth connects businesses, investors and strategic partners across Saudi Arabia, the GCC and international markets.">
 
-<meta name="theme-color" content="#080d19">
+<meta name="keywords" content="Red Arrow Business Growth, Saudi Arabia, GCC, Business Development, Market Expansion, Joint Ventures, Investment Opportunities">
 
 <style>
 :root {
-    --bg: #080d19;
-    --bg2: #101a2c;
-    --red: #e63946;
-    --silver: #dce3ed;
-    --white: #ffffff;
-    --muted: #a5b0c1;
-    --border: rgba(255,255,255,0.12);
+  --bg:#080c16;
+  --panel:#111a2a;
+  --panel2:#172338;
+  --red:#e63946;
+  --red2:#ff5865;
+  --white:#fff;
+  --silver:#d7dfeb;
+  --muted:#9ba9bd;
+  --line:rgba(255,255,255,.12);
+  --gold:#d8b77a;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
+
+html { scroll-behavior:smooth; }
 
 body {
-    background: var(--bg);
-    color: var(--white);
-    font-family: Arial, Helvetica, sans-serif;
-    overflow-x: hidden;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  overflow-x:hidden;
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
-}
+a { color:inherit;text-decoration:none; }
 
-button {
-    font-family: inherit;
-}
+button,input,textarea { font:inherit; }
 
-/* BACKGROUND */
+button { cursor:pointer; }
+
+::selection {
+  background:var(--red);
+  color:white;
+}
 
 .background {
-    position: fixed;
-    inset: 0;
-    z-index: -2;
-    background:
-        radial-gradient(ellipse at 75% 20%, #192d4b 0%, transparent 45%),
-        radial-gradient(ellipse at 10% 80%, #241322 0%, transparent 40%),
-        #080d19;
+  position:fixed;
+  inset:0;
+  z-index:-3;
+  background:
+    radial-gradient(ellipse at 75% 15%,#172c49 0%,transparent 45%),
+    radial-gradient(ellipse at 5% 80%,#26121b 0%,transparent 38%),
+    #080c16;
 }
 
-#particles {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
+#stars {
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
 }
 
 /* NAVIGATION */
 
 header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(8,13,25,0.92);
-    backdrop-filter: blur(18px);
-    border-bottom: 1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(7,11,20,.88);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--line);
 }
 
 .navbar {
-    max-width: 1250px;
-    margin: auto;
-    padding: 17px 25px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+  max-width:1320px;
+  margin:auto;
+  padding:17px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
 }
 
 .logo {
-    font-size: 22px;
-    font-weight: 900;
-    letter-spacing: 1px;
+  display:flex;
+  align-items:center;
+  gap:12px;
 }
 
-.logo span {
-    color: var(--red);
+.logo-mark {
+  width:43px;
+  height:43px;
+  border:2px solid var(--red);
+  transform:rotate(45deg);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 0 20px rgba(230,57,70,.2);
 }
 
-.logo small {
-    display: block;
-    color: var(--silver);
-    font-size: 9px;
-    letter-spacing: 4px;
-    margin-top: 4px;
+.logo-mark span {
+  transform:rotate(-45deg);
+  font-size:21px;
+  font-weight:900;
+  color:var(--red);
+}
+
+.logo-text {
+  font-weight:900;
+  letter-spacing:1.5px;
+  font-size:17px;
+}
+
+.logo-text span { color:var(--red); }
+
+.logo-text small {
+  display:block;
+  font-size:9px;
+  letter-spacing:4px;
+  color:var(--silver);
+  margin-top:5px;
 }
 
 .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 25px;
+  display:flex;
+  align-items:center;
+  gap:24px;
 }
 
 .nav-links a {
-    font-size: 13px;
-    color: #d7dfeb;
-    transition: .3s;
+  font-size:12px;
+  color:var(--silver);
+  transition:.3s;
 }
 
-.nav-links a:hover {
-    color: var(--red);
-}
+.nav-links a:hover { color:var(--red2); }
 
-.nav-contact {
-    background: var(--red);
-    padding: 12px 19px;
-    border-radius: 5px;
-    color: white !important;
+.nav-cta {
+  background:var(--red);
+  padding:12px 18px;
+  border-radius:4px;
+  color:white!important;
 }
 
 .menu-btn {
-    display: none;
-    color: white;
-    background: none;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    padding: 9px 12px;
-    font-size: 22px;
-    cursor: pointer;
+  display:none;
+  background:transparent;
+  color:white;
+  border:1px solid var(--line);
+  border-radius:5px;
+  padding:8px 12px;
+  font-size:23px;
 }
 
 /* HERO */
 
 .hero {
-    max-width: 1250px;
-    min-height: 690px;
-    margin: auto;
-    padding: 75px 25px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 30px;
+  max-width:1320px;
+  min-height:750px;
+  margin:auto;
+  padding:80px 25px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:20px;
 }
 
-.hero-label {
-    display: inline-block;
-    color: #ff6570;
-    border: 1px solid rgba(230,57,70,.4);
-    padding: 10px 15px;
-    border-radius: 30px;
-    font-size: 11px;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
+.hero-content { position:relative;z-index:2; }
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  border:1px solid rgba(230,57,70,.4);
+  background:rgba(230,57,70,.07);
+  color:#ff7b85;
+  padding:11px 16px;
+  border-radius:30px;
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:28px;
+}
+
+.eyebrow:before {
+  content:"";
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:var(--red);
+  box-shadow:0 0 12px var(--red);
 }
 
 .hero h1 {
-    font-size: clamp(42px, 5.5vw, 72px);
-    line-height: 1.08;
-    font-weight: 900;
-    letter-spacing: -2px;
+  font-size:clamp(43px,5.8vw,78px);
+  line-height:1.06;
+  letter-spacing:-3px;
+  font-weight:900;
 }
 
-.hero h1 span {
-    color: var(--red);
+.hero h1 .red { color:var(--red); }
+
+.hero h1 .outline {
+  color:transparent;
+  -webkit-text-stroke:1px #aab8ca;
 }
 
-.hero p {
-    margin-top: 25px;
-    color: var(--muted);
-    font-size: 16px;
-    line-height: 1.9;
-    max-width: 540px;
+.hero-description {
+  max-width:550px;
+  color:var(--muted);
+  line-height:1.95;
+  font-size:15px;
+  margin-top:27px;
 }
 
-.hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 35px;
+.hero-actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:35px;
 }
 
 .btn {
-    display: inline-block;
-    padding: 15px 24px;
-    border-radius: 5px;
-    font-size: 13px;
-    font-weight: bold;
-    transition: .3s;
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  padding:16px 23px;
+  border-radius:4px;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+  transition:.3s;
 }
 
-.btn-red {
-    background: var(--red);
-    color: white;
+.btn-primary {
+  background:linear-gradient(120deg,#e63946,#a9182b);
+  color:white;
+  box-shadow:0 8px 25px rgba(230,57,70,.22);
 }
 
-.btn-red:hover {
-    background: #bd2635;
-    transform: translateY(-3px);
+.btn-primary:hover {
+  transform:translateY(-4px);
+  box-shadow:0 12px 35px rgba(230,57,70,.35);
 }
 
-.btn-outline {
-    border: 1px solid rgba(255,255,255,.35);
+.btn-secondary {
+  border:1px solid rgba(255,255,255,.3);
+  color:white;
 }
 
-.btn-outline:hover {
-    border-color: var(--red);
-    color: #ff6570;
+.btn-secondary:hover {
+  border-color:var(--red);
+  color:#ff8790;
+}
+
+.hero-note {
+  margin-top:40px;
+  color:#8392a8;
+  font-size:10px;
+  letter-spacing:2px;
 }
 
 /* 3D GLOBE */
 
-.globe-area {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 430px;
-    perspective: 1000px;
-    overflow: hidden;
+.globe-stage {
+  min-height:510px;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  perspective:1200px;
 }
 
-.globe {
-    width: min(340px, 75vw);
-    height: min(340px, 75vw);
-    position: relative;
-    border-radius: 50%;
-    background:
-        radial-gradient(circle at 35% 30%, rgba(110,170,220,.55), transparent 20%),
-        radial-gradient(circle at 40% 40%, #254e79 0%, #102641 38%, #07111f 70%);
-    box-shadow:
-        inset -30px -25px 60px #020711,
-        inset 15px 10px 45px rgba(100,160,220,.3),
-        0 0 70px rgba(42,112,180,.25);
-    animation: globeFloat 6s ease-in-out infinite;
-    transform-style: preserve-3d;
+#globeCanvas {
+  width:100%;
+  max-width:650px;
+  height:540px;
+  display:block;
+  touch-action:pan-y;
+  cursor:grab;
 }
 
-.globe::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background:
-        repeating-linear-gradient(
-            0deg,
-            transparent 0px,
-            transparent 36px,
-            rgba(130,190,235,.18) 37px,
-            transparent 38px
-        ),
-        repeating-linear-gradient(
-            90deg,
-            transparent 0px,
-            transparent 36px,
-            rgba(130,190,235,.18) 37px,
-            transparent 38px
-        );
-    opacity: .8;
-    animation: rotateGrid 18s linear infinite;
+.globe-label {
+  position:absolute;
+  bottom:25px;
+  left:50%;
+  transform:translateX(-50%);
+  text-align:center;
+  width:100%;
+  pointer-events:none;
 }
 
-.globe::after {
-    content: "";
-    position: absolute;
-    inset: -18px;
-    border: 1px solid rgba(230,57,70,.55);
-    border-radius: 50%;
-    transform: rotateX(65deg);
-    box-shadow: 0 0 20px rgba(230,57,70,.2);
+.globe-label strong {
+  font-size:11px;
+  letter-spacing:4px;
+  color:var(--silver);
 }
 
-.globe-shine {
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: linear-gradient(130deg,
-        rgba(255,255,255,.18),
-        transparent 40%,
-        rgba(0,0,0,.5));
+.globe-label span {
+  display:block;
+  font-size:9px;
+  color:var(--muted);
+  letter-spacing:2px;
+  margin-top:8px;
 }
 
-.orbit {
-    position: absolute;
-    inset: -45px;
-    border: 1px solid rgba(255,255,255,.17);
-    border-radius: 50%;
-    transform: rotateX(68deg) rotateZ(-25deg);
-    animation: orbit 15s linear infinite;
+.globe-status {
+  position:absolute;
+  top:12%;
+  right:0;
+  background:rgba(10,20,35,.8);
+  border:1px solid var(--line);
+  padding:12px 16px;
+  border-radius:5px;
+  font-size:10px;
+  color:#a9bed3;
+  letter-spacing:1px;
+  pointer-events:none;
 }
 
-.orbit.two {
-    inset: -65px;
-    transform: rotateX(70deg) rotateZ(35deg);
-    border-color: rgba(230,57,70,.35);
-    animation-direction: reverse;
+.status-dot {
+  display:inline-block;
+  width:7px;
+  height:7px;
+  background:#48d597;
+  border-radius:50%;
+  margin-right:7px;
+  box-shadow:0 0 10px #48d597;
 }
 
-.orbit-dot {
-    position: absolute;
-    top: 50%;
-    left: -5px;
-    width: 10px;
-    height: 10px;
-    background: var(--red);
-    border-radius: 50%;
-    box-shadow: 0 0 15px var(--red);
-}
+/* SECTION COMMON */
 
-.globe-center {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 20px;
-    font-weight: 900;
-    letter-spacing: 3px;
-    text-shadow: 0 3px 15px black;
-}
-
-@keyframes globeFloat {
-    0%,100% { transform: translateY(0) rotateY(-10deg); }
-    50% { transform: translateY(-15px) rotateY(10deg); }
-}
-
-@keyframes rotateGrid {
-    from { transform: rotateY(0deg); }
-    to { transform: rotateY(360deg); }
-}
-
-@keyframes orbit {
-    from { transform: rotateX(68deg) rotateZ(0deg); }
-    to { transform: rotateX(68deg) rotateZ(360deg); }
-}
-
-/* GENERAL SECTIONS */
-
-section {
-    padding: 95px 25px;
-}
+section { padding:105px 25px; }
 
 .container {
-    max-width: 1200px;
-    margin: auto;
+  max-width:1200px;
+  margin:auto;
 }
 
-.section-heading {
-    text-align: center;
-    margin-bottom: 55px;
+.section-title {
+  text-align:center;
+  margin-bottom:60px;
 }
 
-.section-heading small {
-    color: var(--red);
-    letter-spacing: 4px;
-    font-size: 11px;
-    font-weight: bold;
+.section-title small {
+  color:var(--red2);
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:4px;
 }
 
-.section-heading h2 {
-    font-size: clamp(30px,4vw,44px);
-    margin-top: 15px;
+.section-title h2 {
+  font-size:clamp(31px,4vw,47px);
+  margin-top:16px;
+  letter-spacing:-1px;
 }
 
-.section-heading p {
-    color: var(--muted);
-    margin-top: 15px;
-    line-height: 1.8;
+.section-title p {
+  color:var(--muted);
+  line-height:1.9;
+  font-size:14px;
+  max-width:650px;
+  margin:17px auto 0;
+}
+
+.section-line {
+  width:55px;
+  height:3px;
+  background:var(--red);
+  margin:20px auto 0;
 }
 
 /* ABOUT */
 
+.about {
+  background:linear-gradient(180deg,rgba(18,29,47,.65),rgba(8,12,22,.3));
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+
 .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 50px;
-    align-items: center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.about-visual {
+  min-height:390px;
+  position:relative;
+  border:1px solid var(--line);
+  background:
+    radial-gradient(circle at 50% 45%,rgba(230,57,70,.15),transparent 50%),
+    linear-gradient(145deg,#18263d,#0b1220);
+  border-radius:12px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.about-visual:before,
+.about-visual:after {
+  content:"";
+  position:absolute;
+  width:290px;
+  height:290px;
+  border:1px solid rgba(230,57,70,.3);
+  border-radius:50%;
+  transform:rotateX(65deg);
+}
+
+.about-visual:after {
+  width:230px;
+  height:230px;
+  border-color:rgba(255,255,255,.2);
+  transform:rotateY(65deg);
+}
+
+.about-symbol {
+  width:120px;
+  height:120px;
+  border:2px solid var(--red);
+  transform:rotate(45deg);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0 0 60px rgba(230,57,70,.2);
+}
+
+.about-symbol span {
+  transform:rotate(-45deg);
+  font-size:48px;
+  font-weight:900;
+  color:var(--red);
+}
+
+.about-caption {
+  position:absolute;
+  bottom:24px;
+  font-size:10px;
+  letter-spacing:4px;
+  color:#a7b4c7;
 }
 
 .about-content h2 {
-    font-size: 37px;
-    line-height: 1.3;
-    margin-bottom: 22px;
+  font-size:clamp(30px,4vw,43px);
+  line-height:1.2;
+  margin-bottom:25px;
 }
 
-.about-content h2 span {
-    color: var(--red);
-}
+.about-content h2 span { color:var(--red); }
 
 .about-content p {
-    color: var(--muted);
-    line-height: 2;
-    margin-bottom: 18px;
+  color:var(--muted);
+  font-size:14px;
+  line-height:2;
+  margin-bottom:17px;
 }
 
-.about-box {
-    padding: 40px;
-    border: 1px solid var(--border);
-    background: linear-gradient(145deg, #17243a, #0c1423);
-    border-radius: 12px;
-    transform: perspective(900px) rotateY(-5deg);
-    transition: .4s;
+.about-points {
+  margin-top:28px;
+  display:grid;
+  gap:14px;
 }
 
-.about-box:hover {
-    transform: perspective(900px) rotateY(0deg) translateY(-5px);
+.about-point {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--silver);
+  font-size:13px;
 }
 
-.about-box h3 {
-    color: var(--red);
-    font-size: 24px;
-    margin-bottom: 15px;
-}
-
-.about-box p {
-    color: var(--muted);
-    line-height: 1.9;
+.about-point b {
+  color:var(--red);
+  font-size:18px;
 }
 
 /* SERVICES */
 
-.services {
-    background: rgba(255,255,255,.018);
-}
-
 .service-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 22px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
 }
 
 .service-card {
-    background: linear-gradient(145deg,#17243a,#0c1423);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 32px 26px;
-    transition: .4s;
-    transform-style: preserve-3d;
+  min-height:260px;
+  position:relative;
+  overflow:hidden;
+  padding:32px 27px;
+  border:1px solid var(--line);
+  border-radius:9px;
+  background:linear-gradient(145deg,#17253b,#0d1524);
+  transition:.4s;
+  transform-style:preserve-3d;
+}
+
+.service-card:before {
+  content:"";
+  position:absolute;
+  width:160px;
+  height:160px;
+  right:-85px;
+  top:-85px;
+  border:1px solid rgba(230,57,70,.2);
+  border-radius:50%;
+  transition:.5s;
 }
 
 .service-card:hover {
-    transform: translateY(-10px) perspective(800px) rotateX(3deg);
-    border-color: var(--red);
-    box-shadow: 0 20px 40px rgba(0,0,0,.3);
+  transform:translateY(-9px);
+  border-color:rgba(230,57,70,.7);
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+
+.service-card:hover:before {
+  transform:scale(2);
 }
 
 .service-icon {
-    font-size: 35px;
-    margin-bottom: 22px;
+  width:54px;
+  height:54px;
+  border:1px solid rgba(230,57,70,.45);
+  background:rgba(230,57,70,.08);
+  border-radius:9px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#ff6975;
+  font-size:24px;
+  margin-bottom:25px;
+}
+
+.service-number {
+  position:absolute;
+  top:30px;
+  right:25px;
+  color:rgba(255,255,255,.12);
+  font-size:28px;
+  font-weight:900;
 }
 
 .service-card h3 {
-    font-size: 19px;
-    margin-bottom: 15px;
+  font-size:18px;
+  margin-bottom:15px;
 }
 
 .service-card p {
-    font-size: 13px;
-    line-height: 1.9;
-    color: var(--muted);
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.9;
 }
 
-/* GLOBAL MARKETS */
+/* MARKETS */
+
+.markets {
+  background:linear-gradient(180deg,#0e1727,#0a101d);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
 
 .market-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 15px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
 }
 
-.market {
-    text-align: center;
-    padding: 28px 15px;
-    background: #121e31;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    transition: .3s;
+.market-card {
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+  padding:30px 15px;
+  background:linear-gradient(145deg,#18273d,#101a2a);
+  border:1px solid var(--line);
+  border-radius:8px;
+  transition:.35s;
 }
 
-.market:hover {
-    border-color: var(--red);
-    transform: translateY(-5px);
+.market-card:hover {
+  transform:translateY(-7px);
+  border-color:var(--red);
 }
 
-.market strong {
-    display: block;
-    font-size: 17px;
-    margin-bottom: 10px;
+.market-flag {
+  font-size:37px;
+  margin-bottom:16px;
 }
 
-.market span {
-    color: var(--muted);
-    font-size: 12px;
+.market-card h3 {
+  font-size:15px;
+  margin-bottom:9px;
 }
 
-/* OPPORTUNITY */
-
-.opportunity {
-    background:
-        linear-gradient(120deg,rgba(13,25,44,.96),rgba(8,13,25,.96));
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
+.market-card p {
+  color:var(--muted);
+  font-size:11px;
 }
+
+.market-card small {
+  display:block;
+  color:#e77a82;
+  font-size:9px;
+  letter-spacing:2px;
+  margin-top:16px;
+}
+
+/* OPPORTUNITIES */
 
 .opportunity-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 45px;
-    align-items: center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
 }
 
-.opportunity h2 {
-    font-size: 38px;
-    line-height: 1.3;
-    margin-bottom: 20px;
+.opportunity-content h2 {
+  font-size:clamp(31px,4vw,45px);
+  line-height:1.2;
+  margin:18px 0 22px;
 }
 
-.opportunity h2 span {
-    color: var(--red);
-}
+.opportunity-content h2 span { color:var(--red); }
 
-.opportunity p {
-    color: var(--muted);
-    line-height: 1.9;
+.opportunity-content p {
+  color:var(--muted);
+  line-height:2;
+  font-size:14px;
+  margin-bottom:28px;
 }
 
 .opportunity-list {
-    display: grid;
-    gap: 15px;
+  display:grid;
+  gap:14px;
 }
 
 .opportunity-item {
-    padding: 20px;
-    border-left: 3px solid var(--red);
-    background: rgba(255,255,255,.045);
-    color: var(--silver);
-    font-size: 14px;
+  display:flex;
+  gap:17px;
+  align-items:center;
+  padding:21px;
+  background:linear-gradient(100deg,#17243a,#101827);
+  border:1px solid var(--line);
+  border-radius:5px;
+  transition:.3s;
+}
+
+.opportunity-item:hover {
+  border-color:var(--red);
+  transform:translateX(5px);
+}
+
+.opportunity-item strong {
+  color:var(--red);
+  font-size:18px;
+}
+
+.opportunity-item span {
+  font-size:13px;
+  color:var(--silver);
+}
+
+/* CALL TO ACTION */
+
+.cta {
+  padding:75px 25px;
+  text-align:center;
+  background:
+    radial-gradient(ellipse at center,rgba(230,57,70,.17),transparent 65%),
+    #111a2a;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+
+.cta h2 {
+  font-size:clamp(30px,4vw,44px);
+}
+
+.cta h2 span { color:var(--red); }
+
+.cta p {
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.8;
+  margin:18px auto 28px;
+  max-width:650px;
 }
 
 /* CONTACT */
 
 .contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:45px;
 }
 
 .contact-info h3 {
-    font-size: 26px;
-    margin-bottom: 20px;
+  font-size:27px;
+  margin-bottom:18px;
 }
 
-.contact-info p {
-    color: var(--muted);
-    line-height: 1.9;
-    margin-bottom: 22px;
+.contact-info>p {
+  color:var(--muted);
+  font-size:14px;
+  line-height:2;
+  margin-bottom:25px;
 }
 
-.contact-item {
-    padding: 17px 0;
-    border-bottom: 1px solid var(--border);
-    color: var(--silver);
-    font-size: 14px;
+.contact-row {
+  padding:17px 0;
+  border-bottom:1px solid var(--line);
+  color:var(--silver);
+  font-size:13px;
 }
 
-.contact-item span {
-    color: var(--red);
-    margin-right: 10px;
+.contact-row strong {
+  display:block;
+  color:var(--red2);
+  font-size:10px;
+  letter-spacing:2px;
+  margin-bottom:7px;
 }
+
+.contact-row a:hover { color:var(--red2); }
 
 .contact-form {
-    padding: 30px;
-    background: #121e31;
-    border: 1px solid var(--border);
-    border-radius: 10px;
+  padding:34px;
+  background:linear-gradient(145deg,#18263d,#101827);
+  border:1px solid var(--line);
+  border-radius:10px;
 }
 
 .contact-form h3 {
-    margin-bottom: 20px;
+  font-size:21px;
+  margin-bottom:8px;
+}
+
+.form-note {
+  color:var(--muted);
+  font-size:12px;
+  margin-bottom:23px;
+  line-height:1.7;
+}
+
+.form-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.contact-form label {
+  display:block;
+  font-size:11px;
+  color:var(--silver);
+  margin-bottom:8px;
 }
 
 .contact-form input,
-.contact-form textarea {
-    width: 100%;
-    background: #080d19;
-    border: 1px solid var(--border);
-    padding: 15px;
-    margin-bottom: 15px;
-    border-radius: 5px;
-    color: white;
-    font-size: 14px;
+.contact-form textarea,
+.contact-form select {
+  width:100%;
+  background:#09111e;
+  color:white;
+  border:1px solid var(--line);
+  padding:14px;
+  border-radius:4px;
+  margin-bottom:16px;
+  outline:none;
+  font-size:13px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color:var(--red);
+}
+
+.contact-form select option {
+  background:#09111e;
 }
 
 .contact-form textarea {
-    min-height: 120px;
-    resize: vertical;
+  min-height:120px;
+  resize:vertical;
 }
 
 .contact-form button {
-    width: 100%;
-    border: none;
-    cursor: pointer;
+  width:100%;
+  border:none;
+}
+
+.form-disclaimer {
+  color:#8593a6;
+  font-size:10px;
+  line-height:1.7;
+  margin-top:14px;
 }
 
 /* FOOTER */
 
 footer {
-    background: #050913;
-    border-top: 1px solid var(--border);
-    padding: 45px 25px;
+  background:#050913;
+  border-top:1px solid var(--line);
+  padding:55px 25px 25px;
 }
 
-.footer-inner {
-    max-width: 1200px;
-    margin: auto;
-    display: flex;
-    justify-content: space-between;
-    gap: 25px;
-    flex-wrap: wrap;
+.footer-main {
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:50px;
+  padding-bottom:40px;
 }
 
-.footer-inner p {
-    color: var(--muted);
-    font-size: 12px;
-    line-height: 2;
+.footer-main p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.9;
+  margin-top:18px;
+  max-width:350px;
+}
+
+.footer-main h4 {
+  font-size:13px;
+  margin-bottom:20px;
 }
 
 .footer-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    font-size: 12px;
-    color: var(--muted);
+  display:grid;
+  gap:13px;
+}
+
+.footer-links a {
+  color:var(--muted);
+  font-size:12px;
+  transition:.3s;
+}
+
+.footer-links a:hover { color:var(--red); }
+
+.footer-bottom {
+  max-width:1200px;
+  margin:auto;
+  padding-top:22px;
+  border-top:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+  color:#8190a5;
+  font-size:11px;
 }
 
 /* WHATSAPP */
 
 .whatsapp {
-    position: fixed;
-    bottom: 23px;
-    right: 23px;
-    width: 58px;
-    height: 58px;
-    background: #25d366;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 28px;
-    color: white;
-    z-index: 1000;
-    box-shadow: 0 5px 25px rgba(37,211,102,.3);
-    transition: .3s;
+  position:fixed;
+  right:24px;
+  bottom:24px;
+  z-index:900;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#25d366;
+  color:white;
+  font-size:27px;
+  box-shadow:0 6px 25px rgba(37,211,102,.3);
+  transition:.3s;
 }
 
-.whatsapp:hover {
-    transform: scale(1.1);
-}
+.whatsapp:hover { transform:scale(1.1); }
 
-/* ANIMATION */
+/* REVEAL ANIMATIONS */
 
 .reveal {
-    opacity: 0;
-    transform: translateY(35px);
-    transition: opacity .8s ease, transform .8s ease;
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity .8s ease,transform .8s ease;
 }
 
 .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
+  opacity:1;
+  transform:translateY(0);
 }
 
-/* MOBILE */
+/* RESPONSIVE */
 
-@media(max-width:900px) {
+@media(max-width:950px) {
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:75px;
+    left:0;
+    width:100%;
+    padding:25px;
+    background:#0b1423;
+    border-bottom:1px solid var(--line);
+    flex-direction:column;
+    align-items:flex-start;
+    gap:22px;
+  }
 
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 72px;
-        left: 0;
-        width: 100%;
-        background: #0b1322;
-        padding: 25px;
-        flex-direction: column;
-        align-items: flex-start;
-        border-bottom: 1px solid var(--border);
-    }
+  .nav-links.active { display:flex; }
 
-    .nav-links.active {
-        display: flex;
-    }
+  .menu-btn { display:block; }
 
-    .menu-btn {
-        display: block;
-    }
+  .hero {
+    grid-template-columns:1fr;
+    text-align:center;
+    padding-top:65px;
+  }
 
-    .hero {
-        grid-template-columns: 1fr;
-        text-align: center;
-        padding-top: 65px;
-    }
+  .hero-description { margin-left:auto;margin-right:auto; }
 
-    .hero p {
-        margin-left: auto;
-        margin-right: auto;
-    }
+  .hero-actions { justify-content:center; }
 
-    .hero-buttons {
-        justify-content: center;
-    }
+  .hero-note { margin-bottom:20px; }
 
-    .globe-area {
-        min-height: 390px;
-    }
+  .globe-stage { min-height:450px; }
 
-    .about-grid,
-    .opportunity-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
+  .about-grid,
+  .opportunity-grid,
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
 
-    .service-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
+  .service-grid { grid-template-columns:repeat(2,1fr); }
 
-    .market-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
+  .market-grid { grid-template-columns:repeat(2,1fr); }
+
+  .about-visual { min-height:340px; }
 }
 
-@media(max-width:550px) {
+@media(max-width:580px) {
+  .navbar { padding:14px 17px; }
 
-    .hero h1 {
-        font-size: 43px;
-    }
+  .logo-text { font-size:14px; }
 
-    .service-grid {
-        grid-template-columns: 1fr;
-    }
+  .hero {
+    padding:65px 18px 30px;
+    min-height:auto;
+  }
 
-    .about-box {
-        padding: 25px;
-    }
+  .hero h1 {
+    font-size:45px;
+    letter-spacing:-2px;
+  }
 
-    section {
-        padding: 70px 18px;
-    }
+  .hero-description { font-size:13px; }
 
-    .footer-inner {
-        flex-direction: column;
-    }
+  .globe-stage { min-height:350px; }
+
+  #globeCanvas { height:380px; }
+
+  section { padding:75px 18px; }
+
+  .service-grid { grid-template-columns:1fr; }
+
+  .market-grid { grid-template-columns:repeat(2,1fr); }
+
+  .market-card { padding:23px 8px; }
+
+  .contact-form { padding:22px; }
+
+  .form-grid { grid-template-columns:1fr; }
+
+  .footer-main { grid-template-columns:1fr;gap:30px; }
+
+  .footer-bottom { flex-direction:column; }
+
+  .globe-status { font-size:8px;top:5%; }
 }
 
 @media(prefers-reduced-motion:reduce) {
-    *, *::before, *::after {
-        scroll-behavior: auto !important;
-        animation: none !important;
-        transition: none !important;
-    }
+  *,*::before,*::after {
+    animation:none!important;
+    transition:none!important;
+    scroll-behavior:auto!important;
+  }
 
-    .reveal {
-        opacity: 1;
-        transform: none;
-    }
+  .reveal { opacity:1;transform:none; }
 }
 </style>
 </head>
@@ -774,83 +1000,91 @@ footer {
 <body>
 
 <div class="background"></div>
-<canvas id="particles"></canvas>
+<canvas id="stars"></canvas>
 
-<!-- NAVIGATION -->
+<!-- HEADER -->
 
 <header>
 <nav class="navbar">
 
 <a href="#home" class="logo">
-RED <span>ARROW</span>
-<small>BUSINESS GROWTH</small>
+  <div class="logo-mark"><span>R</span></div>
+  <div class="logo-text">
+    RED <span>ARROW</span>
+    <small>BUSINESS GROWTH</small>
+  </div>
 </a>
 
-<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
-☰
-</button>
+<button class="menu-btn" id="menuBtn"
+aria-label="Open navigation" aria-expanded="false">☰</button>
 
 <div class="nav-links" id="navLinks">
-<a href="#home">Home</a>
-<a href="#about">About Us</a>
-<a href="#services">Services</a>
-<a href="#markets">Markets</a>
-<a href="#opportunities">Opportunities</a>
-<a href="#contact" class="nav-contact">Contact Us</a>
+  <a href="#home">Home</a>
+  <a href="#about">About Us</a>
+  <a href="#services">Services</a>
+  <a href="#markets">Markets</a>
+  <a href="#opportunities">Opportunities</a>
+  <a href="#contact" class="nav-cta">Contact Us</a>
 </div>
 
 </nav>
 </header>
 
-<!-- HERO -->
-
 <main>
+
+<!-- HERO -->
 
 <section class="hero" id="home">
 
 <div class="hero-content reveal">
 
-<div class="hero-label">
+<div class="eyebrow">
 INTERNATIONAL BUSINESS DEVELOPMENT NETWORK
 </div>
 
 <h1>
 Connecting<br>
-<span>Opportunities.</span><br>
-Building Businesses.
+<span class="red">Opportunities.</span><br>
+<span class="outline">Building Businesses.</span>
 </h1>
 
-<p>
-Red Arrow Business Growth helps companies explore new markets,
-establish strategic partnerships and unlock international
-business opportunities across Saudi Arabia and the GCC region.
+<p class="hero-description">
+Red Arrow Business Growth connects businesses, investors
+and strategic partners with international opportunities.
+We help companies explore new markets, develop commercial
+relationships and build sustainable business growth across
+Saudi Arabia and the GCC region.
 </p>
 
-<div class="hero-buttons">
-<a href="#services" class="btn btn-red">EXPLORE OUR SERVICES</a>
-<a href="#contact" class="btn btn-outline">LET'S CONNECT</a>
+<div class="hero-actions">
+<a href="#services" class="btn btn-primary">
+EXPLORE OUR SERVICES ↗
+</a>
+
+<a href="#contact" class="btn btn-secondary">
+LET'S CONNECT →
+</a>
+</div>
+
+<div class="hero-note">
+CONNECTING OPPORTUNITIES. BUILDING BUSINESSES. EXPANDING MARKETS.
 </div>
 
 </div>
 
-<div class="globe-area reveal">
+<div class="globe-stage reveal">
 
-<div class="globe">
+<canvas id="globeCanvas"
+aria-label="Interactive 3D globe showing Red Arrow's target markets"></canvas>
 
-<div class="globe-shine"></div>
-
-<div class="globe-center">
-RED ARROW
+<div class="globe-status">
+<span class="status-dot"></span>
+GLOBAL NETWORK VISUALIZATION
 </div>
 
-<div class="orbit">
-<div class="orbit-dot"></div>
-</div>
-
-<div class="orbit two">
-<div class="orbit-dot"></div>
-</div>
-
+<div class="globe-label">
+<strong>RED ARROW GLOBAL NETWORK</strong>
+<span>SAUDI ARABIA · GCC · INTERNATIONAL MARKETS</span>
 </div>
 
 </div>
@@ -859,13 +1093,18 @@ RED ARROW
 
 <!-- ABOUT -->
 
-<section id="about">
+<section class="about" id="about">
 
 <div class="container about-grid">
 
+<div class="about-visual reveal">
+<div class="about-symbol"><span>R</span></div>
+<div class="about-caption">INTERNATIONAL BUSINESS GROWTH</div>
+</div>
+
 <div class="about-content reveal">
 
-<div class="hero-label">WHO WE ARE</div>
+<div class="eyebrow">WHO WE ARE</div>
 
 <h2>
 Building Connections.<br>
@@ -880,48 +1119,22 @@ across Saudi Arabia and the GCC region.
 </p>
 
 <p>
-We support companies seeking market expansion, strategic
-alliances, commercial representation and business
-development opportunities.
+We support companies seeking market expansion,
+strategic alliances, commercial representation and
+business development opportunities.
 </p>
 
 <p>
-Our approach is built on relationships, market understanding,
-commercial strategy and long-term partnerships.
+Our approach is built on relationships, market
+understanding, commercial strategy and long-term
+partnerships.
 </p>
 
-<a href="#contact" class="btn btn-red">CONNECT WITH US</a>
-
+<div class="about-points">
+<div class="about-point"><b>✦</b> Strategic business relationships</div>
+<div class="about-point"><b>✦</b> International market opportunities</div>
+<div class="about-point"><b>✦</b> Long-term commercial partnerships</div>
 </div>
-
-<div class="about-box reveal">
-
-<h3>Our Vision</h3>
-
-<p>
-To become a trusted international business development
-network connecting markets, businesses, investors and
-strategic partners.
-</p>
-
-<br>
-
-<h3>Our Mission</h3>
-
-<p>
-To create meaningful business connections, facilitate
-commercial opportunities and support sustainable
-international business growth.
-</p>
-
-<br>
-
-<h3>Our Approach</h3>
-
-<p>
-Strategic thinking, professional relationships,
-market intelligence and opportunity-driven execution.
-</p>
 
 </div>
 
@@ -931,47 +1144,47 @@ market intelligence and opportunity-driven execution.
 
 <!-- SERVICES -->
 
-<section class="services" id="services">
+<section id="services">
 
 <div class="container">
 
-<div class="section-heading reveal">
-
-<small>WHAT WE DO</small>
-
-<h2>Our Business Services</h2>
-
+<div class="section-title reveal">
+<small>OUR EXPERTISE</small>
+<h2>Business Growth Solutions</h2>
 <p>
-Strategic business development solutions designed
-to connect companies with new opportunities.
+Connecting companies with the relationships,
+markets and opportunities that support their growth.
 </p>
-
+<div class="section-line"></div>
 </div>
 
 <div class="service-grid">
 
 <div class="service-card reveal">
+<div class="service-number">01</div>
 <div class="service-icon">🌍</div>
 <h3>Market Expansion</h3>
 <p>
 Supporting companies exploring new markets,
-identifying commercial opportunities and
-developing international growth strategies.
+identifying commercial opportunities and developing
+international growth strategies.
 </p>
 </div>
 
 <div class="service-card reveal">
+<div class="service-number">02</div>
 <div class="service-icon">🤝</div>
 <h3>Partnerships & Joint Ventures</h3>
 <p>
 Connecting businesses with potential strategic
-partners and supporting the development
-of long-term commercial relationships.
+partners and supporting the development of
+long-term commercial relationships.
 </p>
 </div>
 
 <div class="service-card reveal">
-<div class="service-icon">💼</div>
+<div class="service-number">03</div>
+<div class="service-icon">◆</div>
 <h3>Investment & Business Opportunities</h3>
 <p>
 Facilitating connections between businesses,
@@ -980,6 +1193,7 @@ investors and potential commercial opportunities.
 </div>
 
 <div class="service-card reveal">
+<div class="service-number">04</div>
 <div class="service-icon">🏢</div>
 <h3>Business Setup & Market Entry</h3>
 <p>
@@ -990,17 +1204,19 @@ service providers.
 </div>
 
 <div class="service-card reveal">
-<div class="service-icon">📈</div>
+<div class="service-number">05</div>
+<div class="service-icon">↗</div>
 <h3>Sales Development</h3>
 <p>
 Developing commercial relationships,
-identifying potential customers and
-supporting business growth initiatives.
+identifying potential customers and supporting
+business growth initiatives.
 </p>
 </div>
 
 <div class="service-card reveal">
-<div class="service-icon">🌐</div>
+<div class="service-number">06</div>
+<div class="service-icon">◎</div>
 <h3>Commercial Representation</h3>
 <p>
 Supporting companies seeking commercial
@@ -1017,58 +1233,69 @@ relationships in target markets.
 
 <!-- MARKETS -->
 
-<section id="markets">
+<section class="markets" id="markets">
 
 <div class="container">
 
-<div class="section-heading reveal">
-
+<div class="section-title reveal">
 <small>OUR INTERNATIONAL NETWORK</small>
-
 <h2>Connecting Global Markets</h2>
-
 <p>
-Exploring business opportunities across key
+Exploring business opportunities across important
 regional and international markets.
 </p>
-
+<div class="section-line"></div>
 </div>
 
 <div class="market-grid">
 
-<div class="market reveal">
-<strong>🇸🇦 Saudi Arabia</strong>
-<span>Kingdom of Saudi Arabia</span>
+<div class="market-card reveal">
+<div class="market-flag">🇸🇦</div>
+<h3>Saudi Arabia</h3>
+<p>Kingdom of Saudi Arabia</p>
+<small>GCC MARKET</small>
 </div>
 
-<div class="market reveal">
-<strong>🇧🇭 Bahrain</strong>
-<span>Kingdom of Bahrain</span>
+<div class="market-card reveal">
+<div class="market-flag">🇧🇭</div>
+<h3>Bahrain</h3>
+<p>Kingdom of Bahrain</p>
+<small>GCC MARKET</small>
 </div>
 
-<div class="market reveal">
-<strong>🇦🇪 United Arab Emirates</strong>
-<span>UAE</span>
+<div class="market-card reveal">
+<div class="market-flag">🇦🇪</div>
+<h3>United Arab Emirates</h3>
+<p>UAE</p>
+<small>GCC MARKET</small>
 </div>
 
-<div class="market reveal">
-<strong>🇴🇲 Oman</strong>
-<span>Sultanate of Oman</span>
+<div class="market-card reveal">
+<div class="market-flag">🇴🇲</div>
+<h3>Oman</h3>
+<p>Sultanate of Oman</p>
+<small>GCC MARKET</small>
 </div>
 
-<div class="market reveal">
-<strong>🇶🇦 Qatar</strong>
-<span>State of Qatar</span>
+<div class="market-card reveal">
+<div class="market-flag">🇶🇦</div>
+<h3>Qatar</h3>
+<p>State of Qatar</p>
+<small>GCC MARKET</small>
 </div>
 
-<div class="market reveal">
-<strong>🇰🇼 Kuwait</strong>
-<span>State of Kuwait</span>
+<div class="market-card reveal">
+<div class="market-flag">🇰🇼</div>
+<h3>Kuwait</h3>
+<p>State of Kuwait</p>
+<small>GCC MARKET</small>
 </div>
 
-<div class="market reveal">
-<strong>🇺🇸 United States</strong>
-<span>USA</span>
+<div class="market-card reveal">
+<div class="market-flag">🇺🇸</div>
+<h3>United States</h3>
+<p>USA</p>
+<small>INTERNATIONAL MARKET</small>
 </div>
 
 </div>
@@ -1079,30 +1306,29 @@ regional and international markets.
 
 <!-- OPPORTUNITIES -->
 
-<section class="opportunity" id="opportunities">
+<section id="opportunities">
 
 <div class="container opportunity-grid">
 
-<div class="reveal">
+<div class="opportunity-content reveal">
 
-<div class="hero-label">GROW BEYOND BORDERS</div>
+<div class="eyebrow">GROW BEYOND BORDERS</div>
 
 <h2>
-Your Next Business Opportunity
-Starts With <span>A Connection.</span>
+Your Next Business Opportunity Starts With
+<span>A Connection.</span>
 </h2>
 
 <p>
-Whether you are entering Saudi Arabia, expanding
-across the GCC or looking for international
-business partners, Red Arrow Business Growth
-can help you explore the right connections.
+Whether you are entering Saudi Arabia,
+expanding across the GCC or looking for
+international business partners, Red Arrow
+Business Growth can help you explore
+the right connections.
 </p>
 
-<br>
-
-<a href="#contact" class="btn btn-red">
-DISCUSS YOUR BUSINESS GOALS
+<a href="#contact" class="btn btn-primary">
+DISCUSS YOUR BUSINESS GOALS ↗
 </a>
 
 </div>
@@ -1110,26 +1336,54 @@ DISCUSS YOUR BUSINESS GOALS
 <div class="opportunity-list reveal">
 
 <div class="opportunity-item">
-01 — International Market Development
+<strong>01</strong>
+<span>International Market Development</span>
 </div>
 
 <div class="opportunity-item">
-02 — Strategic Business Partnerships
+<strong>02</strong>
+<span>Strategic Business Partnerships</span>
 </div>
 
 <div class="opportunity-item">
-03 — Investment Opportunity Connections
+<strong>03</strong>
+<span>Investment Opportunity Connections</span>
 </div>
 
 <div class="opportunity-item">
-04 — Business Entry & Expansion
+<strong>04</strong>
+<span>Business Entry & Expansion</span>
 </div>
 
 <div class="opportunity-item">
-05 — Commercial Growth & Representation
+<strong>05</strong>
+<span>Commercial Growth & Representation</span>
 </div>
 
 </div>
+
+</div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+
+<div class="container reveal">
+
+<h2>
+Let's Build Something <span>Meaningful.</span>
+</h2>
+
+<p>
+Connect with Red Arrow Business Growth
+and explore new possibilities for your business.
+</p>
+
+<a href="#contact" class="btn btn-primary">
+START A BUSINESS CONVERSATION ↗
+</a>
 
 </div>
 
@@ -1141,17 +1395,14 @@ DISCUSS YOUR BUSINESS GOALS
 
 <div class="container">
 
-<div class="section-heading reveal">
-
+<div class="section-title reveal">
 <small>LET'S BUILD SOMETHING TOGETHER</small>
-
 <h2>Connect With Red Arrow</h2>
-
 <p>
 Tell us about your business goals.
 Let's explore opportunities together.
 </p>
-
+<div class="section-line"></div>
 </div>
 
 <div class="contact-grid">
@@ -1167,31 +1418,36 @@ strategic partners interested in
 international business development.
 </p>
 
-<div class="contact-item">
-<span>✉</span>
+<div class="contact-row">
+<strong>EMAIL ADDRESS</strong>
+<a href="mailto:admin@redarrow.it.com">
 admin@redarrow.it.com
+</a>
 </div>
 
-<div class="contact-item">
-<span>☎</span>
+<div class="contact-row">
+<strong>BUSINESS CONTACT</strong>
+<a href="tel:+966546106380">
 +966 54 610 6380
+</a>
 </div>
 
-<div class="contact-item">
-<span>📍</span>
-Head Office: Riyadh, Saudi Arabia
+<div class="contact-row">
+<strong>HEAD OFFICE</strong>
+Riyadh, Saudi Arabia
 </div>
 
-<div class="contact-item">
-<span>🌐</span>
+<div class="contact-row">
+<strong>MARKET COVERAGE</strong>
 Saudi Arabia & GCC Region
 </div>
 
 <br>
 
-<a href="https://wa.me/966546106380"
-class="btn btn-red" target="_blank" rel="noopener">
-CHAT ON WHATSAPP
+<a class="btn btn-primary"
+href="https://wa.me/966546106380"
+target="_blank" rel="noopener">
+WHATSAPP BUSINESS ↗
 </a>
 
 </div>
@@ -1200,27 +1456,67 @@ CHAT ON WHATSAPP
 
 <h3>Business Inquiry</h3>
 
+<p class="form-note">
+Complete the details below to start a conversation
+with our business development team.
+</p>
+
 <form id="contactForm">
 
-<input type="text" id="name"
-placeholder="Your Full Name" required>
+<div class="form-grid">
 
-<input type="text" id="company"
-placeholder="Company Name">
+<div>
+<label for="name">Full Name *</label>
+<input id="name" name="name" type="text"
+placeholder="Your full name" required maxlength="100">
+</div>
 
-<input type="email" id="email"
-placeholder="Your Email Address" required>
+<div>
+<label for="company">Company Name</label>
+<input id="company" name="company" type="text"
+placeholder="Your company" maxlength="120">
+</div>
 
-<input type="text" id="country"
-placeholder="Your Country">
+<div>
+<label for="email">Email Address *</label>
+<input id="email" name="email" type="email"
+placeholder="Your email address" required maxlength="150">
+</div>
 
-<textarea id="message"
+<div>
+<label for="country">Country *</label>
+<input id="country" name="country" type="text"
+placeholder="Your country" required maxlength="100">
+</div>
+
+</div>
+
+<label for="interest">Business Interest</label>
+
+<select id="interest" name="interest">
+<option value="Market Expansion">Market Expansion</option>
+<option value="Partnerships and Joint Ventures">Partnerships & Joint Ventures</option>
+<option value="Investment Opportunities">Investment Opportunities</option>
+<option value="Business Setup and Market Entry">Business Setup & Market Entry</option>
+<option value="Sales Development">Sales Development</option>
+<option value="Commercial Representation">Commercial Representation</option>
+<option value="Other Business Inquiry">Other</option>
+</select>
+
+<label for="message">Your Message *</label>
+
+<textarea id="message" name="message"
 placeholder="Tell us about your business requirements..."
-required></textarea>
+required maxlength="2000"></textarea>
 
-<button type="submit" class="btn btn-red">
-SEND BUSINESS INQUIRY
+<button type="submit" class="btn btn-primary">
+SEND INQUIRY THROUGH WHATSAPP ↗
 </button>
+
+<p class="form-disclaimer">
+Your inquiry will be prepared in WhatsApp.
+You must press Send in WhatsApp to submit it.
+</p>
 
 </form>
 
@@ -1238,208 +1534,673 @@ SEND BUSINESS INQUIRY
 
 <footer>
 
-<div class="footer-inner">
+<div class="footer-main">
 
 <div>
-<div class="logo">
+
+<a href="#home" class="logo">
+<div class="logo-mark"><span>R</span></div>
+<div class="logo-text">
 RED <span>ARROW</span>
 <small>BUSINESS GROWTH</small>
 </div>
+</a>
 
 <p>
-Connecting Opportunities. Building Businesses.<br>
+Connecting Opportunities. Building Businesses.
 Expanding Markets.
+
+An international business development network
+focused on relationships, market expansion
+and strategic commercial opportunities.
 </p>
+
 </div>
 
+<div>
+<h4>QUICK LINKS</h4>
 <div class="footer-links">
 <a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#markets">Markets</a>
-<a href="#contact">Contact</a>
+<a href="#about">About Us</a>
+<a href="#services">Our Services</a>
+<a href="#markets">Global Markets</a>
+<a href="#opportunities">Opportunities</a>
+<a href="#contact">Contact Us</a>
+</div>
 </div>
 
-<p>
-© <span id="year"></span> Red Arrow Business Growth.<br>
-All Rights Reserved.
-</p>
+<div>
+<h4>CONTACT INFORMATION</h4>
+<div class="footer-links">
+<a href="mailto:admin@redarrow.it.com">admin@redarrow.it.com</a>
+<a href="tel:+966546106380">+966 54 610 6380</a>
+<a href="tel:+966570675701">+966 57 067 5701</a>
+<a href="tel:+973 35435668">+973 354 356 68</a>
+<a href="https://wa.me/966546106380" target="_blank" rel="noopener">WhatsApp Business</a>
+<span style="color:#9ba9bd;font-size:12px">Riyadh, Saudi Arabia</span>
+</div>
+</div>
 
+</div>
+
+<div class="footer-bottom">
+<span>© <span id="year"></span> Red Arrow Business Growth. All Rights Reserved.</span>
+<span>CONNECTING OPPORTUNITIES. BUILDING BUSINESSES.</span>
 </div>
 
 </footer>
 
-<!-- WHATSAPP FLOATING BUTTON -->
+<!-- WHATSAPP FLOAT -->
 
 <a href="https://wa.me/966546106380"
 class="whatsapp"
 target="_blank"
 rel="noopener"
-aria-label="Contact Red Arrow on WhatsApp">
+aria-label="Chat with Red Arrow on WhatsApp">
 ☎
 </a>
 
+<!-- THREE.JS REAL 3D GLOBE -->
+
+<script type="module">
+
+const canvas = document.getElementById("globeCanvas");
+
+try {
+
+  const THREE = await import(
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+  );
+
+  const scene = new THREE.Scene();
+
+  const camera = new THREE.PerspectiveCamera(
+    42,
+    canvas.clientWidth / canvas.clientHeight,
+    0.1,
+    100
+  );
+
+  camera.position.z = 5.5;
+
+  const renderer = new THREE.WebGLRenderer({
+    canvas,
+    antialias:true,
+    alpha:true
+  });
+
+  renderer.setPixelRatio(
+    Math.min(window.devicePixelRatio || 1, 2)
+  );
+
+  renderer.setSize(
+    canvas.clientWidth,
+    canvas.clientHeight,
+    false
+  );
+
+  const globeGroup = new THREE.Group();
+  scene.add(globeGroup);
+
+  const sphereGeometry = new THREE.SphereGeometry(
+    1.55, 80, 80
+  );
+
+  /* DRAW A STYLIZED WORLD MAP TEXTURE */
+
+  const mapCanvas = document.createElement("canvas");
+  mapCanvas.width = 2048;
+  mapCanvas.height = 1024;
+
+  const ctx = mapCanvas.getContext("2d");
+
+  ctx.fillStyle = "#102a46";
+  ctx.fillRect(0,0,2048,1024);
+
+  /* LONGITUDE AND LATITUDE GRID */
+
+  ctx.strokeStyle = "rgba(100,170,220,0.20)";
+  ctx.lineWidth = 2;
+
+  for(let x=0;x<=2048;x+=128) {
+    ctx.beginPath();
+    ctx.moveTo(x,0);
+    ctx.lineTo(x,1024);
+    ctx.stroke();
+  }
+
+  for(let y=0;y<=1024;y+=85) {
+    ctx.beginPath();
+    ctx.moveTo(0,y);
+    ctx.lineTo(2048,y);
+    ctx.stroke();
+  }
+
+  /* STYLIZED CONTINENT SHAPES */
+
+  const continents = [
+
+    [[180,210],[250,145],[340,125],[410,170],[450,260],
+    [410,330],[370,410],[320,465],[280,410],[250,325]],
+
+    [[420,470],[495,440],[545,490],[570,600],[535,720],
+    [480,825],[445,720],[415,610]],
+
+    [[850,180],[960,130],[1100,155],[1170,225],
+    [1110,300],[1030,310],[960,270],[900,330],
+    [830,270]],
+
+    [[970,330],[1090,320],[1160,405],[1120,540],
+    [1050,675],[985,615],[940,490]],
+
+    [[1140,190],[1280,130],[1450,150],[1570,230],
+    [1710,220],[1800,290],[1740,385],[1610,400],
+    [1520,340],[1430,400],[1310,370],[1210,300]],
+
+    [[1460,420],[1570,410],[1680,485],[1710,580],
+    [1620,650],[1510,605],[1450,520]],
+
+    [[1750,750],[1850,730],[1910,800],[1840,860]]
+  ];
+
+  continents.forEach(poly => {
+
+    ctx.beginPath();
+
+    poly.forEach((point,index) => {
+      if(index===0) ctx.moveTo(point[0],point[1]);
+      else ctx.lineTo(point[0],point[1]);
+    });
+
+    ctx.closePath();
+
+    ctx.fillStyle = "#40816f";
+    ctx.fill();
+
+    ctx.strokeStyle = "#77b19a";
+    ctx.lineWidth = 5;
+    ctx.stroke();
+
+  });
+
+  const texture = new THREE.CanvasTexture(mapCanvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+
+  const globeMaterial = new THREE.MeshPhongMaterial({
+    map:texture,
+    shininess:25,
+    specular:new THREE.Color("#5b91bd")
+  });
+
+  const globe = new THREE.Mesh(
+    sphereGeometry,
+    globeMaterial
+  );
+
+  globeGroup.add(globe);
+
+  /* ATMOSPHERE */
+
+  const atmosphere = new THREE.Mesh(
+    new THREE.SphereGeometry(1.62,64,64),
+    new THREE.MeshBasicMaterial({
+      color:0x3986c7,
+      transparent:true,
+      opacity:0.09,
+      side:THREE.BackSide
+    })
+  );
+
+  globeGroup.add(atmosphere);
+
+  /* LIGHTING */
+
+  scene.add(
+    new THREE.AmbientLight(0x9db9dc,1.4)
+  );
+
+  const mainLight = new THREE.DirectionalLight(
+    0xffffff,2.4
+  );
+
+  mainLight.position.set(4,3,5);
+  scene.add(mainLight);
+
+  const redLight = new THREE.PointLight(
+    0xe63946,35,10
+  );
+
+  redLight.position.set(-3,-1,3);
+  scene.add(redLight);
+
+  /* COUNTRY COORDINATES */
+
+  const locations = [
+    {name:"Saudi Arabia",lat:24.7,lon:46.7},
+    {name:"Bahrain",lat:26.1,lon:50.5},
+    {name:"UAE",lat:24.5,lon:54.4},
+    {name:"Oman",lat:23.6,lon:58.5},
+    {name:"Qatar",lat:25.3,lon:51.5},
+    {name:"Kuwait",lat:29.3,lon:47.5},
+    {name:"United States",lat:38.9,lon:-77.0}
+  ];
+
+  function positionOnGlobe(lat,lon,radius) {
+
+    const phi = (90-lat)*Math.PI/180;
+    const theta = (lon+180)*Math.PI/180;
+
+    return new THREE.Vector3(
+      -radius*Math.sin(phi)*Math.cos(theta),
+      radius*Math.cos(phi),
+      radius*Math.sin(phi)*Math.sin(theta)
+    );
+
+  }
+
+  const markerPositions = [];
+
+  /* COUNTRY MARKERS */
+
+  locations.forEach(location => {
+
+    const position = positionOnGlobe(
+      location.lat,
+      location.lon,
+      1.57
+    );
+
+    markerPositions.push(position);
+
+    const marker = new THREE.Mesh(
+      new THREE.SphereGeometry(.035,16,16),
+      new THREE.MeshBasicMaterial({
+        color:0xff5865
+      })
+    );
+
+    marker.position.copy(position);
+    globeGroup.add(marker);
+
+    const glow = new THREE.Mesh(
+      new THREE.SphereGeometry(.07,16,16),
+      new THREE.MeshBasicMaterial({
+        color:0xe63946,
+        transparent:true,
+        opacity:.23
+      })
+    );
+
+    glow.position.copy(position);
+    globeGroup.add(glow);
+
+  });
+
+  /* BUSINESS CONNECTION ARCS */
+
+  const base = markerPositions[0];
+
+  markerPositions.slice(1).forEach((target,index) => {
+
+    const middle = base.clone().add(target).multiplyScalar(.5);
+
+    middle.normalize().multiplyScalar(
+      1.95 + index*.06
+    );
+
+    const curve = new THREE.QuadraticBezierCurve3(
+      base,
+      middle,
+      target
+    );
+
+    const points = curve.getPoints(60);
+
+    const geometry = new THREE.BufferGeometry()
+      .setFromPoints(points);
+
+    const material = new THREE.LineBasicMaterial({
+      color:0xe63946,
+      transparent:true,
+      opacity:.7
+    });
+
+    const line = new THREE.Line(
+      geometry,
+      material
+    );
+
+    globeGroup.add(line);
+
+  });
+
+  /* ORBIT RINGS */
+
+  const orbit1 = new THREE.Mesh(
+    new THREE.TorusGeometry(1.95,.003,8,160),
+    new THREE.MeshBasicMaterial({
+      color:0xe63946,
+      transparent:true,
+      opacity:.5
+    })
+  );
+
+  orbit1.rotation.x = 1.15;
+  orbit1.rotation.y = .35;
+  globeGroup.add(orbit1);
+
+  const orbit2 = new THREE.Mesh(
+    new THREE.TorusGeometry(2.12,.002,8,160),
+    new THREE.MeshBasicMaterial({
+      color:0x86a9ce,
+      transparent:true,
+      opacity:.35
+    })
+  );
+
+  orbit2.rotation.x = 1.8;
+  orbit2.rotation.y = -.3;
+  globeGroup.add(orbit2);
+
+  /* MOUSE DRAG ROTATION */
+
+  let dragging = false;
+  let lastX = 0;
+  let lastY = 0;
+
+  let velocityX = 0;
+  let velocityY = 0;
+
+  canvas.addEventListener("pointerdown",event => {
+    dragging = true;
+    lastX = event.clientX;
+    lastY = event.clientY;
+    canvas.setPointerCapture(event.pointerId);
+  });
+
+  canvas.addEventListener("pointermove",event => {
+
+    if(!dragging) return;
+
+    velocityY = (event.clientX-lastX)*.006;
+    velocityX = (event.clientY-lastY)*.004;
+
+    globeGroup.rotation.y += velocityY;
+    globeGroup.rotation.x += velocityX;
+
+    lastX = event.clientX;
+    lastY = event.clientY;
+
+  });
+
+  function stopDragging() {
+    dragging = false;
+  }
+
+  canvas.addEventListener("pointerup",stopDragging);
+  canvas.addEventListener("pointercancel",stopDragging);
+
+  /* ANIMATION */
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  function animate() {
+
+    requestAnimationFrame(animate);
+
+    if(!dragging && !reducedMotion) {
+
+      globeGroup.rotation.y += .0018;
+      globeGroup.rotation.y += velocityY*.1;
+      globeGroup.rotation.x += velocityX*.1;
+
+      velocityY *= .96;
+      velocityX *= .96;
+
+    }
+
+    renderer.render(scene,camera);
+
+  }
+
+  animate();
+
+  /* RESPONSIVE RESIZE */
+
+  const resizeObserver = new ResizeObserver(() => {
+
+    const width = canvas.clientWidth;
+    const height = canvas.clientHeight;
+
+    if(!width || !height) return;
+
+    camera.aspect = width/height;
+    camera.updateProjectionMatrix();
+
+    renderer.setSize(width,height,false);
+
+  });
+
+  resizeObserver.observe(canvas);
+
+} catch(error) {
+
+  console.error("3D globe could not initialize:",error);
+
+  canvas.style.background =
+    "radial-gradient(circle,#24527c,#09111e)";
+
+  canvas.style.borderRadius = "50%";
+
+}
+
+</script>
+
+<!-- SITE INTERACTIONS -->
+
 <script>
 
-/* MOBILE MENU */
+/* MOBILE NAVIGATION */
 
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
-menuBtn.addEventListener("click", function() {
+menuBtn.addEventListener("click",function(){
 
-    const isOpen = navLinks.classList.toggle("active");
+  const open = navLinks.classList.toggle("active");
 
-    menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.setAttribute("aria-expanded",String(open));
+
+  menuBtn.textContent = open ? "×" : "☰";
 
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
 
-    link.addEventListener("click", () => {
+  link.addEventListener("click",function(){
 
-        navLinks.classList.remove("active");
-        menuBtn.setAttribute("aria-expanded", "false");
+    navLinks.classList.remove("active");
+    menuBtn.setAttribute("aria-expanded","false");
+    menuBtn.textContent = "☰";
 
-    });
+  });
 
 });
 
-/* COPYRIGHT YEAR */
+/* COPYRIGHT */
 
 document.getElementById("year").textContent =
 new Date().getFullYear();
 
-/* SCROLL ANIMATION */
+/* SCROLL REVEAL */
 
-const observer = new IntersectionObserver(entries => {
+const revealObserver = new IntersectionObserver(entries => {
 
-    entries.forEach(entry => {
+  entries.forEach(entry => {
 
-        if (entry.isIntersecting) {
+    if(entry.isIntersecting) {
 
-            entry.target.classList.add("visible");
+      entry.target.classList.add("visible");
+      revealObserver.unobserve(entry.target);
 
-            observer.unobserve(entry.target);
-
-        }
-
-    });
-
-}, {threshold: 0.12});
-
-document.querySelectorAll(".reveal").forEach(element => {
-    observer.observe(element);
-});
-
-/* CONTACT FORM - WHATSAPP */
-
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    const name = document.getElementById("name").value.trim();
-    const company = document.getElementById("company").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const country = document.getElementById("country").value.trim();
-    const message = document.getElementById("message").value.trim();
-
-    if (!name || !email || !message) {
-        alert("Please complete all required fields.");
-        return;
     }
 
-    const text =
-`NEW BUSINESS INQUIRY - RED ARROW BUSINESS GROWTH
+  });
+
+},{threshold:.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  revealObserver.observe(element);
+});
+
+/* WHATSAPP CONTACT FORM */
+
+document.getElementById("contactForm").addEventListener(
+"submit",function(event){
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const company = document.getElementById("company").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const country = document.getElementById("country").value.trim();
+  const interest = document.getElementById("interest").value;
+  const message = document.getElementById("message").value.trim();
+
+  if(!name || !email || !country || !message) {
+    alert("Please complete all required fields.");
+    return;
+  }
+
+  const phone = "966546106380";
+
+  const inquiry =
+`RED ARROW BUSINESS GROWTH
+NEW BUSINESS INQUIRY
 
 Name: ${name}
-Company: ${company}
+Company: ${company || "Not provided"}
 Email: ${email}
 Country: ${country}
+Business Interest: ${interest}
 
 Message:
 ${message}`;
 
-    const whatsappURL =
-    "https://wa.me/966546106380?text=" + encodeURIComponent(text);
+  const url =
+    "https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(inquiry);
 
-    window.open(whatsappURL, "_blank", "noopener");
+  window.open(url,"_blank","noopener");
 
 });
 
-/* ANIMATED PARTICLES */
+/* STAR BACKGROUND */
 
-const canvas = document.getElementById("particles");
-const ctx = canvas.getContext("2d");
+const starCanvas = document.getElementById("stars");
+const starContext = starCanvas.getContext("2d");
 
-let particles = [];
+let stars = [];
+let starAnimation;
 
-function resizeCanvas() {
+function setupStars() {
 
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const ratio = Math.min(window.devicePixelRatio || 1,2);
 
-    canvas.width = window.innerWidth * dpr;
-    canvas.height = window.innerHeight * dpr;
+  starCanvas.width = window.innerWidth*ratio;
+  starCanvas.height = window.innerHeight*ratio;
 
-    canvas.style.width = window.innerWidth + "px";
-    canvas.style.height = window.innerHeight + "px";
+  starCanvas.style.width = window.innerWidth+"px";
+  starCanvas.style.height = window.innerHeight+"px";
 
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  starContext.setTransform(ratio,0,0,ratio,0,0);
 
-    particles = [];
+  stars = [];
 
-    const count = Math.min(
-        Math.floor(window.innerWidth / 12),
-        100
-    );
+  const amount = Math.min(
+    Math.floor(window.innerWidth/9),
+    130
+  );
 
-    for (let i = 0; i < count; i++) {
+  for(let i=0;i<amount;i++) {
 
-        particles.push({
-
-            x: Math.random() * window.innerWidth,
-            y: Math.random() * window.innerHeight,
-            radius: Math.random() * 1.7 + 0.4,
-            speed: Math.random() * 0.35 + 0.1
-
-        });
-
-    }
-
-}
-
-function animateParticles() {
-
-    ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-
-    particles.forEach(p => {
-
-        p.y -= p.speed;
-
-        if (p.y < 0) {
-            p.y = window.innerHeight;
-            p.x = Math.random() * window.innerWidth;
-        }
-
-        ctx.beginPath();
-
-        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-
-        ctx.fillStyle = "rgba(180,205,235,0.45)";
-
-        ctx.fill();
-
+    stars.push({
+      x:Math.random()*window.innerWidth,
+      y:Math.random()*window.innerHeight,
+      radius:Math.random()*1.2+.2,
+      speed:Math.random()*.18+.04,
+      opacity:Math.random()*.5+.2
     });
 
-    requestAnimationFrame(animateParticles);
+  }
 
 }
 
-resizeCanvas();
+function drawStars() {
 
-animateParticles();
+  starContext.clearRect(
+    0,0,window.innerWidth,window.innerHeight
+  );
 
-window.addEventListener("resize", resizeCanvas);
+  stars.forEach(star => {
+
+    star.y -= star.speed;
+
+    if(star.y<0) {
+      star.y=window.innerHeight;
+      star.x=Math.random()*window.innerWidth;
+    }
+
+    starContext.beginPath();
+
+    starContext.arc(
+      star.x,
+      star.y,
+      star.radius,
+      0,
+      Math.PI*2
+    );
+
+    starContext.fillStyle =
+      `rgba(180,205,235,${star.opacity})`;
+
+    starContext.fill();
+
+  });
+
+  starAnimation = requestAnimationFrame(drawStars);
+
+}
+
+const motionPreference = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+);
+
+function startStars() {
+
+  cancelAnimationFrame(starAnimation);
+
+  if(!motionPreference.matches) {
+    drawStars();
+  } else {
+    starContext.clearRect(
+      0,0,window.innerWidth,window.innerHeight
+    );
+  }
+
+}
+
+setupStars();
+startStars();
+
+window.addEventListener("resize",function(){
+  setupStars();
+  startStars();
+});
+
+motionPreference.addEventListener("change",startStars);
 
 </script>
 
